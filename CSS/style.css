@@ -1,0 +1,176 @@
+.bg-body-tertiary {
+  background: #1e202b !important;
+  color: white !important;
+}
+
+.navbar-nav .nav-link {
+  color: white !important;
+}
+
+.aa {
+  text-decoration: none;
+}
+
+.navbar {
+  padding: 50px 0;
+}
+
+.navbar-nav {
+  width: 53%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.navbar-nav .nav-link {
+  color: #fff !important;
+  min-width: 100px;
+  text-align: center;
+  padding: 6px 2px;
+  border: 2px solid rgba(255, 255, 255, 0);
+  border-radius: 150px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  border-color: #00bfff;
+  color: #00bfff !important;
+}
+.navbar-nav .nav-link.active {
+  border-color: #00bfff;
+  color: #00bfff !important;
+}
+
+
+.bb img {
+  width: 75px;
+}
+
+.logo-contant h1 {
+  font-size: 24px;
+}
+
+.logo-contant small {
+  font-size: 10px;
+}
+
+.boxs {
+  background: url("../img/imageye___-_imgi_6_banner.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 60px 0;
+  text-align: center;
+  height: 389px;
+}
+
+.find-location input[type="text"] {
+  padding: 10px;
+  border: none;
+  background-color: #1e202b;
+  color: white;
+}
+
+.boxs button {
+  right: 10px;
+  top: 3px;
+  padding: 6px 28px;
+}
+
+.boxs .container {
+  width: 58%;
+}
+
+.card {
+  background: #262936;
+  color: white;
+  height: 100%; 
+}
+
+.cc img {
+  width: 30px;
+}
+
+/* .cc {
+width: 116%;
+  gap: 6px;
+  margin-left: -41px;
+} */
+
+/* .card-body h5 {
+  margin-right: 286px;
+} */
+
+/* .ww{
+    margin-top: 41px;
+} */
+.weather .col-md-4 {
+  height: auto;
+}
+
+.weather .container {
+  width: 78%;
+}
+
+.card h3 {
+  font-size: 90px;
+}
+
+.weather .row {
+  position: relative;
+  bottom: 227px;
+}
+
+.weather {
+  background-color: #1e202b;
+  padding: 50px 0; }
+
+.site-footer {
+  position: relative;
+  background: #262936;
+  padding: 40px 0;
+}
+
+.ee {
+  left: 754px;
+}
+
+.social-links i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 2px solid #007bff;
+  border-radius: 50%;
+  color: #007bff;
+  font-size: 18px;
+  margin-right: 10px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+.social-links i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 2px solid #007bff;
+  border-radius: 50%;
+  color: #007bff;
+  font-size: 18px;
+  margin-right: 10px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+i:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+html, body {
+  height: 100%;
+  background-color: #1e202b; 
+  margin: 0;
+  padding: 0;
+}
